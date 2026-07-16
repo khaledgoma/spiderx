@@ -1,0 +1,8 @@
+.env
+*.txt
+reports/
+__pycache__/
+*.pyc
+models/
+spiderx_db/
+*.gguf
