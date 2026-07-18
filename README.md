@@ -1,5 +1,4 @@
 # 🕷️ SpiderX | العنكبوتة
-
 ### The Intelligent Bug Hunter
 
 **Version:** v2.2  
