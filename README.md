@@ -7,7 +7,19 @@
 **License:** MIT  
 
 ---
+## 📚 Knowledge Base (25 Exploit Patterns)
 
+| Category | Patterns |
+|----------|----------|
+| 🔥 Firebase | Open database, Deactivated, Shallow query |
+| 🔐 JWT | None algorithm, Weak secret |
+| 🆔 IDOR | User ID, Order ID |
+| 📁 Exposed Files | .git, .env, Backup files, WordPress debug.log |
+| ☁️ API & Cloud | Hardcoded API keys, Sentry DSN, S3 buckets, Prometheus metrics |
+| 📱 Android | Exported activities, Exported receivers, Deep link hijacking |
+| 🌐 Web | XSS (reflected), SQL injection, SSRF |
+| 💼 Business Logic | Price manipulation, Subscription bypass, OTP bypass |
+| 🏗️ Infrastructure | Subdomain takeover, Internal IP disclosure |
 ## 📖 What is SpiderX?
 
 SpiderX is an autonomous vulnerability scanner for Android & iOS apps. It extracts Firebase URLs, API keys, and internal domains in seconds. With 25 exploit patterns, auto-exploit chain, instant alerts, and professional PDF reports, it's your all-in-one bug hunting companion.
