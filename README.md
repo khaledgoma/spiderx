@@ -1,107 +1,101 @@
-# 🕷️ SpiderX | العنكبوتة
-### The Intelligent Bug Hunter
+# 🕷️ SpiderX | The Autonomous Offensive Security Platform
 
-**Version:** v2.2  
-**Author:** [Khaled Gomaa](https://github.com/khaledgoma)  
-**License:** MIT  
-
----
-## 📚 Knowledge Base (25 Exploit Patterns)
-
-| Category | Patterns |
-|----------|----------|
-| 🔥 Firebase | Open database, Deactivated, Shallow query |
-| 🔐 JWT | None algorithm, Weak secret |
-| 🆔 IDOR | User ID, Order ID |
-| 📁 Exposed Files | .git, .env, Backup files, WordPress debug.log |
-| ☁️ API & Cloud | Hardcoded API keys, Sentry DSN, S3 buckets, Prometheus metrics |
-| 📱 Android | Exported activities, Exported receivers, Deep link hijacking |
-| 🌐 Web | XSS (reflected), SQL injection, SSRF |
-| 💼 Business Logic | Price manipulation, Subscription bypass, OTP bypass |
-| 🏗️ Infrastructure | Subdomain takeover, Internal IP disclosure |
-## 📖 What is SpiderX?
-
-SpiderX is an autonomous vulnerability scanner for Android & iOS apps. It extracts Firebase URLs, API keys, and internal domains in seconds. With 25 exploit patterns, auto-exploit chain, instant alerts, and professional PDF reports, it's your all-in-one bug hunting companion.
+**The most advanced, AI-powered bug hunting and penetration testing suite built in the Middle East.**
+Designed to be your sleepless eye and your impenetrable shield.
 
 ---
 
-## ✨ Features
+## 🧠 Vision
 
-| Feature | Status |
-|---------|:------:|
-| 📱 APK Static Analysis (Manifest + Permissions) | ✅ |
-| 🔥 Fast Scan Mode (Strings-based) | ✅ |
-| 🔑 Secrets Extraction (Firebase, API Keys, Domains) | ✅ |
-| 🧠 Knowledge Base (ChromaDB - 25 patterns) | ✅ |
-| ⚡ Instant Alerts with Remediation Steps | ✅ |
-| 💥 Auto-Exploit Chain (Firebase) | ✅ |
-| 📄 Professional PDF Reports | ✅ |
-| 🕸️ Web Scanner (Subfinder + Nuclei) | ✅ |
-| 🐳 Docker Support | ✅ |
-| 🍎 iOS IPA Scanner | ✅ |
-| 🤖 Local AI (DeepSeek-Coder) | ⚠️ 90% |
+SpiderX is not just a tool; it is an **integrated offensive security platform** that applies the latest in Artificial Intelligence (AI) and automation to detect and exploit vulnerabilities. It was born with one goal: **to be the digital partner for the security researcher, and the key that unlocks the doors to global professionalism.**
+
+> *"From a Bug Hunter to a Cybersecurity Legend."*
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Key Features
 
-```bash
-git clone https://github.com/khaledgoma/spiderx.git
-cd spiderx
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python main.py --apk target.apk -o report_name
-📊 Sample Output
-text
-🕷️ SpiderX - Autonomous Scan
+### 📱 Android Application Analysis (Mobile Hacking)
+- **Secret Extraction:** Automatic discovery of exposed Firebase databases, API keys, and internal domains.
+- **Permission Analysis:** Classifies dangerous permissions and suggests exploitation scenarios.
+- **WebView Scanner:** Detects vulnerabilities like SSL Pinning bypass and risky JavaScript interfaces.
 
-📱 Static Analysis...
-    ✅ Firebase: 1
-    ✅ API Keys: 3
-    ✅ Domains: 20
+### 🌐 Web Application Hacking
+- **Advanced API Fuzzer:** Hidden endpoint discovery with smart Soft 404 detection.
+- **WAF Evasion:** Automatic payload encoding switching and Cloudflare bypass.
+- **Auto-Pivot & Attack Chain:** Links findings (e.g., Firebase Leak -> Credential Stuffing) and executes automated, multi-step attacks.
 
-🔔 Instant Alerts:
-╔══════════════════════════════════╗
-║ ⚠️  HIGH: Hardcoded API Keys (3)
-╚══════════════════════════════════╝
-🛡️  Remediation: Revoke keys immediately
+### ☁️ Cloud & Network Hacking
+- **Cloud Scanner:** Identifies exposed AWS S3, GCP, and Azure storage buckets.
+- **Infrastructure Scanner:** Port scanning (Nmap) and service analysis.
+- **Source Code Auditing:** Dedicated scanners for Java and Solidity to hunt for RCE, Deserialization, and other critical flaws.
 
-📄 Reports:
-✅ JSON: reports/report_name.json
-📄 PDF: reports/report_name.pdf
-🗂️ Project Structure
-text
-spiderx/
-├── main.py                 # CLI interface
-├── spiderx_core/
-│   ├── ai_brain.py         # Local AI engine
-│   ├── alerter.py          # Instant alerts
-│   ├── exploit_chain.py    # Auto-exploitation
-│   ├── knowledge_base.py   # ChromaDB (25 patterns)
-│   ├── orchestrator.py     # Main coordinator
-│   └── reporting_engine.py # PDF generator
-├── tools/
-│   ├── apk_scanner.py      # Android analysis
-│   ├── ipa_scanner.py      # iOS analysis
-│   └── web_scanner.py      # Domain recon
-├── Dockerfile
-└── requirements.txt
-🔮 Roadmap
-AI-powered report writing (Ollama/Gemini)
+### 🧠 Private On-Device AI
+- **Complete Privacy:** Large Language Models (DeepSeek-Coder via llama.cpp) run 100% locally. No internet, no cost.
+- **Knowledge Base (ChromaDB):** Over 25 vulnerability patterns with ready-to-use payloads.
+- **AI Analysis:** Automatically analyzes scan results and generates complex, multi-step attack scenarios.
 
-Dynamic analysis with Frida
+### 🕵️‍♂️ Stealth Mode
+- **IP Rotation:** Full TOR integration to route all traffic through the onion network.
+- **Dynamic Browser Fingerprinting:** Randomizes User-Agent, Referrer, and other headers.
+- **Human Behavior Simulation:** Random delays and actions to evade Intrusion Detection Systems (IDS).
 
-Burp Suite integration
+### 📄 Professional Reporting Engine
+- **OWASP-Compliant PDFs:** Generates ready-to-submit professional reports.
+- **Automated PoC Generation:** Creates `curl` and Python scripts to demonstrate impact.
+- **Evidence Collector:** Automatically captures screenshots and saves HTML responses.
 
-CI/CD pipeline (GitHub Actions)
+---
 
-👤 Author
-Khaled Gomaa
+## 🏆 Real-World Results
 
-GitHub: @khaledgoma
+| Target | Type | Vulnerability | Severity |
+| :--- | :--- | :--- | :--- |
+| **Chefaa** (Egyptian Pharmacy) | Android APK | Exposed Firebase + Google Maps API Keys | `Critical` |
+| **1win** (Betting Platform) | Android APK | Hardcoded, Unrestricted Google API Key | `High` |
+| **TRON DAO** (Blockchain) | Source Code (Java) | Identified potential RCE sinks via Jackson `ObjectMapper` | `Medium` (Under Investigation) |
 
-Email: khaledalqinas@gmail.com
+---
 
-HackerOne: @black1_v
+## 🛠️ Quick Start
 
+1.  **Installation:**
+    ```bash
+    git clone https://github.com/khaledgoma/spiderx.git
+    cd spiderx
+    python3 -m venv venv
+    source venv/bin/activate
+    pip install -r requirements.txt
+    playwright install firefox
+2. Scan an Android App:
+
+  bash
+  python main.py --apk target.apk -o report_name
+3. Scan Source Code (Java/Solidity):
+
+ bash
+ python -c "from tools.blockchain_scanner import BlockchainScanner; BlockchainScanner('/path/to/contracts').scan()"
+
+ 🤝 About the Developer
+I am Khaled Gomaa, an independent Cybersecurity Researcher from Egypt. I didn't build SpiderX to sell it, but to prove that the Arab mindset can compete with the most powerful global tools. I aspire to work with top-tier organizations and government entities to secure their critical infrastructure.
+
+Interested in collaboration or have a question?
+https://img.shields.io/badge/Email-khaledalqinas%2540gmail.com-red
+https://img.shields.io/badge/GitHub-khaledgoma-black
+https://img.shields.io/badge/Pro_Tools-Gumroad-blue
+
+## 🔒 Beyond the Public Version
+
+The open-source version of SpiderX is a powerful community tool, but it represents only a fraction of my R&D in offensive security. I have developed a suite of proprietary modules and advanced AI agents that are not publicly shared, including:
+
+*   Zero-day exploitation chains for specific platforms.
+*   Custom WAF bypass and anti-detection engines.
+*   Automated lateral movement and post-exploitation modules.
+*   Advanced threat intelligence correlation.
+
+These capabilities are reserved for **vetted security collaborations, enterprise-grade penetration tests, and government-level red team engagements.** If you represent a serious organization seeking top-tier offensive security expertise, feel free to reach out.
+
+[![Email](https://img.shields.io/badge/Contact_for_Pro_Modules-Email-red)](mailto:khaledalqinas@gmail.com)
+
+⭐ Support the Project
+If SpiderX helps you, please give the repository a star ⭐ and share it with your community. It motivates me to keep developing advanced, free tools for the community.
